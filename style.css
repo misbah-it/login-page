@@ -1,0 +1,141 @@
+
+body {
+    font-family: 'Helvetica', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f5;       
+    color: #111827;            
+}
+
+.container {
+    max-width: 500px;
+    margin: 80px auto;
+    background-color: #ffffff;  
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    text-align: center;
+    animation: fadeIn 1s ease-in;
+}
+
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #111827;  
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #374151;  
+}
+
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid #d1d5db; 
+    font-size: 16px;
+    color: #111827;             
+    background-color: #f9fafb;  
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #374151;      
+    box-shadow: 0 0 8px rgba(55,65,81,0.2);
+}
+
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #111827;   /* Dark zinc button */
+    color: #f4f4f5;              /* Light text on button */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #2d4161;   
+    transform: translateY(-2px);
+}
+
+
+.data-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.data-card {
+    background-color: #f9fafb;    
+    border-left: 6px solid #111827; 
+    padding: 18px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #111827;             
+    transition: transform 0.3s ease;
+}
+
+.data-card:hover {
+    transform: scale(1.03);
+}
+
+.emoji {
+    font-size: 22px;
+}
+
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        margin: 50px 20px;
+        padding: 30px;
+    }
+    input, select, button {
+        padding: 12px;
+        font-size: 15px;
+    }
+    .data-card {
+        padding: 15px 18px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+    input, select, button {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .data-card {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    .emoji {
+        font-size: 18px;
+    }
+}
